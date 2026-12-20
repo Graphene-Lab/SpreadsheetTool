@@ -36,3 +36,6 @@ Spreadsheet (XLSX) documents for the agent: open/create, cells, ranges, styles, 
 
 Publishes a GitHub release zip **and** a NuGet package; AgentBridge ships it in every release and
 AIOffice builds it into `Tools/SpreadsheetTool` on every dev build.
+
+Publish the `v*` tag (GitHub Release zip) before any host release that must ship it: hosts take
+the latest published zip at build time and the updater replaces `Tools/SpreadsheetTool/` with it.
